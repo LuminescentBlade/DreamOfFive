@@ -2,9 +2,9 @@ import { DoFArtist } from "@dof/src/models/enums";
 
 export const Inga55 = {
     name: 'inga',
-    displayName: 'Huo',
+    displayName: 'Ling Huo',
     artists: [DoFArtist.Lumi],
-    profileName: 'Ling Huo',
+    profileName: 'Yang Ling Huo',
     characterStates: {
         player: 1
     },

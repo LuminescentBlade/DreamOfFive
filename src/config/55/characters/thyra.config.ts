@@ -9,7 +9,7 @@ export const Thyra55 = {
         player: 1
     },
     alt: {
-        home: {
+        casual: {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual',
             chapter: 1

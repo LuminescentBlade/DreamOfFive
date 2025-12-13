@@ -26,11 +26,12 @@ export const Playable55 = [
     Inga55,
     Ravna55, 
     Torvald55,
+    Yusheng55, 
     Weiliang55,
     Feihu55, 
     Shanhua55,
-    Sanniang55, 
-    Bunny55
+    Bunny55,
+    Sanniang55
 ];
 
 export const Characters55 = [
@@ -55,7 +56,6 @@ export const Characters55 = [
     },
     Taiming55,
     Chongying55,
-    Yusheng55, 
     Luanmei55,
     {
         name: 'sensei',

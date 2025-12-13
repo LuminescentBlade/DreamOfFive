@@ -7,5 +7,11 @@ export const Bunny55 = {
     profileName: 'Bunny',
     characterStates: {
         player: 4
+    },
+    alt: {
+        rage: {
+            artists: [DoFArtist.Lumi],
+            displayName: '...?'
+        }
     }
 };

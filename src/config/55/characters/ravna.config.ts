@@ -7,5 +7,12 @@ export const Ravna55 = {
     profileName: 'Wen Xilei',
     characterStates: {
         player: 1
+    },
+    alt:{
+        casino: {
+            artists: [DoFArtist.Lumi],
+            displayName: '"Driver"',
+            chapter: 2
+        }
     }
 };

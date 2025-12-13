@@ -14,10 +14,14 @@ export const Annelise55 = {
             displayName: 'Court',
             chapter: 1
         },
+        disguise: {
+            artists: [DoFArtist.Lumi, DoFArtist.Sev],
+            chapter: 2
+        },
         casual: {
             artists: [DoFArtist.Lumi, DoFArtist.Sev],
             displayName: 'Casual',
-            chapter: 2
+            chapter: 3
         }
     }
 };

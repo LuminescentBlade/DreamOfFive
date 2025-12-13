@@ -6,6 +6,14 @@ export const Yusheng55 = {
     artists: [DoFArtist.Lumi],
     profileName: 'Liu Yusheng',
     characterStates: {
-        npc: 2 
+        npc: 2, 
+        player: 4
+    },
+    alt:{
+        casino: {
+            artists: [DoFArtist.Lumi],
+            displayName: '"Scholar"',
+            chapter: 2
+        }
     }
 };

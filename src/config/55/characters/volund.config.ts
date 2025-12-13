@@ -14,30 +14,35 @@ export const Volund55 = {
             displayName: 'Court',
             chapter: 1
         },
-        'armor-2': {
+        disguise: {
             artists: [DoFArtist.Lumi],
-            displayName: '2',
             chapter: 2
         },
+        // 'armor-2': {
+        //     artists: [DoFArtist.Lumi],
+        //     displayName: '2',
+        //     chapter: 5.5
+        // },
         casual: {
             artists: [DoFArtist.Lumi],
-            displayName: 'Casual 1',
+            displayName: 'Casual',
             chapter: 2
-        },
-        'armor-3': {
-            artists: [DoFArtist.Lumi],
-            displayName: '3',
-            chapter: 3
         },
         'casual-2': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 2',
             chapter: 3
         },
-        'armor-4': {
+        'armor-3': {
             artists: [DoFArtist.Lumi],
-            displayName: '4',
-            chapter: 5
+            displayName: 'Armored Alt',
+            chapter: 3
         }
+        
+        // 'armor-4': {
+        //     artists: [DoFArtist.Lumi],
+        //     displayName: '4',
+        //     chapter: 5
+        // }
     }
 };

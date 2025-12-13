@@ -3,13 +3,15 @@
 import { Characters55 } from "@dof/src/config/55/characters";
 import { IRenderCharacterConfig, IRenderItemConfig, RenderCharacter, UnitSheet } from "@dof/src/lib";
 import { useState, useEffect } from "react";
+import styles from './page.module.scss';
 
 let unitSheetData: { [key: string]: IRenderItemConfig[] } = {};
 let init = false;
 let forceAll: boolean | undefined;
 let characters: RenderCharacter[];
+let altList = new Map<string, boolean>();
 
-export default function Character55Page(){
+export default function Character55Page() {
     let chapterLimit = 99;
     const forceAllKey = 'asf';
 
@@ -36,9 +38,10 @@ export default function Character55Page(){
                 window.localStorage.setItem(forceAllKey, `false`);
             }
             if (!init) {
-                characters = Characters55.map((character: any) => new RenderCharacter(character, (name:string)=>`/mugs/characters/5.5/${name}.png`));
+                characters = Characters55.map((character: any) => new RenderCharacter(character, (name: string) => `/mugs/characters/5.5/${name}.png`));
                 unitSheetData = parseCharacters(chapterLimit);
                 init = true;
+                setAltList();
             }
             updateCharacterPage({ ...characterPageState, forceAll, unitSheetData, chapterLimit });
         }
@@ -100,8 +103,36 @@ export default function Character55Page(){
             updateCharacterPage({ ...characterPageState, forceAll });
         }
     }
-    return<>
+
+    function setAltList() {
+        altList = Object.values(unitSheetData).reduce((alts: Map<string, boolean>, data: IRenderItemConfig[]) => {
+            data.forEach((item: IRenderItemConfig) => {
+                if (item.alts?.length) {
+                    alts.set(item.name, true);
+                }
+            });
+            return alts;
+        }, new Map<string, boolean>);
+    }
+
+    function expandAll(event: any, updateState: (state: any) => void) {
+        updateState({ expansion: altList });
+    }
+
+    function renderSpriteSheetControls(updateState: (state: any) => void) {
+        const collapseAll = (event: any) => {
+            updateState({ expansion: new Map<string, boolean>() });
+        }
+
+        return <div className={styles.spritesheetControls}>
+            <div className={`${styles.expandCollapse} flex-end flex-line-container`}>
+                <button className="text-button" onClick={(event: any) => { expandAll(event, updateState) }}>Expand All</button>
+                <button className="text-button" onClick={collapseAll}>Collapse All</button>
+            </div>
+        </div>
+    }
+    return <>
         {/* <UnitSheet data={characterPageState.unitSheetData} artistConfig={DoFArtistConfig} getOnClick={getClickFunction} renderControls={renderSpriteSheetControls} /> */}
-        <UnitSheet data={characterPageState.unitSheetData} artistConfig={{}}></UnitSheet>
+        <UnitSheet data={characterPageState.unitSheetData} artistConfig={{}} renderControls={renderSpriteSheetControls} ></UnitSheet>
     </>;
 }
