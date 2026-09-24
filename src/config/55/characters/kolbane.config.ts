@@ -9,40 +9,65 @@ export const Kolbane55 = {
         player: 1
     },
     alt: {
-        'c-route': {
+        'b': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Alt Look',
+            displayName: 'Alt',
             chapter: 1
         },
-        court: {
+        'c1-a-cutscene': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Court',
+            displayName: 'Formal 1',
             chapter: 1
         },
-        casual: {
+        'c2-a-cutscene': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 1',
             chapter: 2
         },
-        'c-casual': {
+        'c2-cutscene-2': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 2',
             chapter: 2
         },
-        casino: {
+        'c2-b-cutscene':{
+            artists: [DoFArtist.Lumi],
+            displayName: 'Vest',
+            chapter: 5
+        }, 
+        'c2': {
             artists: [DoFArtist.Lumi],
             displayName: '"Uthred"',
             chapter: 2
         },
-        cooking: {
+        'c3x-cutscene': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Apron',
+            displayName: 'Mourning',
+            chapter: 100
+        },
+        'c3x-neutral': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Helmetless',
             chapter: 3.5
         },
-        styled: {
+        'c4-a-neutral': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Stylish',
+            displayName: 'Funeral',
+            chapter: 100
+        },
+        'c4-b-cutscene': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Cooking',
+            chapter: 4
+        },
+        // 'extrafits-1':{
+        //     artists: [DoFArtist.Lumi],
+        //     displayName: 'Extra 1',
+        //     chapter: 5
+        // },
+        'c5x': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Wedding',
             chapter: 5
-        }
+        },
     },
 };

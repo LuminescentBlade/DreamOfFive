@@ -9,18 +9,24 @@ export const Annelise55 = {
         player: 1
     },
     alt: {
-        court: {
+        'c1-cutscene': {
             artists: [DoFArtist.Lumi, DoFArtist.Sev],
             displayName: 'Court',
             chapter: 1
         },
-        disguise: {
+        'c2-combat': {
             artists: [DoFArtist.Lumi, DoFArtist.Sev],
+            displayName: 'Disguise',
             chapter: 2
         },
-        casual: {
+        'c2-cutscene': {
             artists: [DoFArtist.Lumi, DoFArtist.Sev],
-            displayName: 'Casual',
+            displayName: 'Casual 1',
+            chapter: 3
+        },
+        'c3-cutscene': {
+            artists: [DoFArtist.Lumi, DoFArtist.Sev],
+            displayName: 'Casual 2',
             chapter: 3
         }
     }

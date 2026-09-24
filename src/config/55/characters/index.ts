@@ -2,17 +2,17 @@ import { DoFArtist } from "@dof/src/models/enums";
 import { Annelise55 } from "./annelise.config";
 import { Bunny55 } from "./bunny.config";
 import { Chongying55 } from "./chongying.config";
-import { Elvira55 } from "./elvira.config";
+import { LingXing55 } from "./lingxing.config";
 import { Feihu55 } from "./feihu.config";
-import { Inga55 } from "./inga.config";
+import { LingHuo55 } from "./linghuo.config";
 import { Kolbane55 } from "./kolbane.config";
 import { Luanmei55 } from "./luanmei.config";
-import { Ravna55 } from "./ravna.config";
+import { Xilei55 } from "./xilei.config";
 import { Sanniang55 } from "./sanniang.config";
 import { Shanhua55 } from "./shanhua.config";
 import { Taiming55 } from "./taiming.config";
 import { Thyra55 } from "./thyra.config";
-import { Torvald55 } from "./torvald.config";
+import { Tingxi55 } from "./tingxi.config";
 import { Volund55 } from "./volund.config";
 import { Weiliang55 } from "./weiliang.config";
 import { Yusheng55 } from "./yusheng.config";
@@ -22,10 +22,10 @@ export const Playable55 = [
     Kolbane55, 
     Volund55,
     Annelise55, 
-    Elvira55,
-    Inga55,
-    Ravna55, 
-    Torvald55,
+    LingXing55,
+    LingHuo55,
+    Xilei55, 
+    Tingxi55,
     Yusheng55, 
     Weiliang55,
     Feihu55, 

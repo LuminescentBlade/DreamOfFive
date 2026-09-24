@@ -1,7 +1,7 @@
 import { DoFArtist } from "@dof/src/models/enums";
 
-export const Torvald55 = {
-    name: 'torvald',
+export const Tingxi55 = {
+    name: 'tingxi',
     displayName: 'Tingxi',
     artists: [DoFArtist.Lumi],
     profileName: 'Long Tingxi',

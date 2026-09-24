@@ -1,17 +1,17 @@
 import { DoFArtist } from "@dof/src/models/enums";
 
-export const Ravna55 = {
-    name: 'ravna',
-    displayName: 'Xilei',
+export const LingHuo55 = {
+    name: 'linghuo',
+    displayName: 'Ling Huo',
     artists: [DoFArtist.Lumi],
-    profileName: 'Wen Xilei',
+    profileName: 'Yang Ling Huo',
     characterStates: {
         player: 1
     },
     alt:{
-        casino: {
+        c2: {
             artists: [DoFArtist.Lumi],
-            displayName: '"Driver"',
+            displayName: '"Yinliu"',
             chapter: 2
         }
     }

@@ -9,40 +9,45 @@ export const Volund55 = {
         player: 1
     },
     alt: {
-        court: {
+        'c1-cutscene': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Court',
+            displayName: 'Royal Guard',
             chapter: 1
         },
-        disguise: {
+        'c2-cutscene': {
             artists: [DoFArtist.Lumi],
+            displayName: 'Casual 1',
             chapter: 2
         },
-        // 'armor-2': {
-        //     artists: [DoFArtist.Lumi],
-        //     displayName: '2',
-        //     chapter: 5.5
-        // },
-        casual: {
+        'c2-combat': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Casual',
+            displayName: 'Disguise',
             chapter: 2
         },
-        'casual-2': {
+        'c3-cutscene': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 2',
             chapter: 3
         },
-        'armor-3': {
+        'c3-combat': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Armored Alt',
+            displayName: 'Masked',
             chapter: 3
+        },
+        'c3x': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Unmasked',
+            chapter: 3
+        },
+        'c4-combat-cutscene': {
+            artists: [DoFArtist.Lumi],
+            displayName: '4',
+            chapter: 100
+        },
+        'c5x': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Fancy',
+            chapter: 5
         }
-        
-        // 'armor-4': {
-        //     artists: [DoFArtist.Lumi],
-        //     displayName: '4',
-        //     chapter: 5
-        // }
     }
 };
