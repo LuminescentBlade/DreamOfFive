@@ -9,6 +9,16 @@ export const Volund55 = {
         player: 1
     },
     alt: {
+         'c3-combat': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Masked',
+            chapter: 3
+        },
+        'c3x': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Unmasked',
+            chapter: 3
+        },
         'c1-cutscene': {
             artists: [DoFArtist.Lumi],
             displayName: 'Royal Guard',
@@ -19,29 +29,19 @@ export const Volund55 = {
             displayName: 'Casual 1',
             chapter: 2
         },
-        'c2-combat': {
-            artists: [DoFArtist.Lumi],
-            displayName: 'Disguise',
-            chapter: 2
-        },
         'c3-cutscene': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 2',
             chapter: 3
         },
-        'c3-combat': {
+        'c2-combat': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Masked',
-            chapter: 3
-        },
-        'c3x': {
-            artists: [DoFArtist.Lumi],
-            displayName: 'Unmasked',
-            chapter: 3
+            displayName: 'Disguise',
+            chapter: 2
         },
         'c4-combat-cutscene': {
             artists: [DoFArtist.Lumi],
-            displayName: '4',
+            displayName: 'Funeral',
             chapter: 100
         },
         'c5x': {

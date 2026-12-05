@@ -32,7 +32,7 @@ export default function Character55Page() {
             if (forceAllData) {
                 forceAll = forceAllData === `${true}`;
                 if (forceAll) {
-                    chapterLimit = 99;
+                    chapterLimit = 100;
                 }
             } else {
                 window.localStorage.setItem(forceAllKey, `false`);

@@ -28,6 +28,11 @@ export const Annelise55 = {
             artists: [DoFArtist.Lumi, DoFArtist.Sev],
             displayName: 'Casual 2',
             chapter: 3
+        },
+        'c4': {
+            artists: [DoFArtist.Lumi, DoFArtist.Sev],
+            displayName: 'Funeral',
+            chapter: 100
         }
     }
 };

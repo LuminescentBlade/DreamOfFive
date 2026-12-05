@@ -9,16 +9,22 @@ export const Kolbane55 = {
         player: 1
     },
     alt: {
+        'c3x-neutral': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Helmetless',
+            chapter: 3.5
+        },
         'b': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Alt',
+            displayName: 'Alt Armor',
             chapter: 1
         },
         'c1-a-cutscene': {
             artists: [DoFArtist.Lumi],
-            displayName: 'Formal 1',
+            displayName: 'Court',
             chapter: 1
         },
+        
         'c2-a-cutscene': {
             artists: [DoFArtist.Lumi],
             displayName: 'Casual 1',
@@ -34,6 +40,11 @@ export const Kolbane55 = {
             displayName: 'Vest',
             chapter: 5
         }, 
+        'c4-b-cutscene': {
+            artists: [DoFArtist.Lumi],
+            displayName: 'Cooking',
+            chapter: 4
+        },
         'c2': {
             artists: [DoFArtist.Lumi],
             displayName: '"Uthred"',
@@ -44,21 +55,13 @@ export const Kolbane55 = {
             displayName: 'Mourning',
             chapter: 100
         },
-        'c3x-neutral': {
-            artists: [DoFArtist.Lumi],
-            displayName: 'Helmetless',
-            chapter: 3.5
-        },
+        
         'c4-a-neutral': {
             artists: [DoFArtist.Lumi],
             displayName: 'Funeral',
             chapter: 100
         },
-        'c4-b-cutscene': {
-            artists: [DoFArtist.Lumi],
-            displayName: 'Cooking',
-            chapter: 4
-        },
+       
         // 'extrafits-1':{
         //     artists: [DoFArtist.Lumi],
         //     displayName: 'Extra 1',
